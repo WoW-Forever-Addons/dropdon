@@ -1,5 +1,9 @@
 # Changes
 
+## 0.13.1
+
+- **More loot:** loot lists extended with the latest All The Things data, nothing removed (Upper Blackrock Spire, Dire Maul and others).
+
 ## 0.13.0
 
 - **More loot:** loot lists of instances were extended with data from the latest sources, nothing was removed. Blackmaw Hold now has its 7 bosses with loot, The Shaper's Terrace its bosses with loot, and Blackrock Depths, Stratholme, Dire Maul and Scholomance have more drops. Item quality colours are filled in too.
