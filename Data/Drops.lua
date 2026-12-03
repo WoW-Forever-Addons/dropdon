@@ -518,7 +518,7 @@ ns.DROPS = {
   [239] = { name = "Uldaman", src = "new", min = 41, max = 51, raid = false, map = 230,
     bosses = {
       { name = "Baelog", id = 6906, enc = false, wing = "", items = { 9399, 9401, 9400 } },
-      { name = "Eric \"The Swift\"", id = 6907, enc = false, wing = "", items = { 9394, 9398, 2459 } },
+      { name = "Eric \"The Swift\"", id = 6907, enc = false, wing = "", items = { 9394, 9398, 2459, 7453 } },
       { name = "Olaf", id = 6908, enc = false, wing = "", items = { 9404, 9403, 1177 } },
       { name = "Remains of a Paladin", id = 6912, enc = false, wing = "", items = { 7886 } },
       { name = "Revelosh", id = 467, enc = true, wing = "", items = { 7741, 9389, 9388, 9390, 9387 } },

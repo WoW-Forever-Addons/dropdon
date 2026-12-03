@@ -193,6 +193,7 @@ ns.ITEM_FALLBACK = {
   [7192] = "Schematic: Goblin Rocket Boots|2|26|0",
   [7230] = "Smite's Mighty Hammer|3|23|18",
   [7365] = "Gnoam Sprecklesprocket|1|0|0",
+  [7453] = "Pattern: Swift Boots|2|40|0",
   [7560] = "Schematic: Gnomish Universal Remote|1|25|0",
   [7561] = "Schematic: Goblin Jumper Cables|1|33|0",
   [7606] = "Polar Gauntlets|3|22|0",

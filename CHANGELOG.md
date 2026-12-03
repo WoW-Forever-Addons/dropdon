@@ -1,5 +1,9 @@
 # Changes
 
+## 0.13.2
+
+- **Loot data:** updated with the latest All The Things data, nothing removed.
+
 ## 0.13.1
 
 - **More loot:** loot lists extended with the latest All The Things data, nothing removed (Upper Blackrock Spire, Dire Maul and others).
