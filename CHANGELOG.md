@@ -1,5 +1,11 @@
 # Changes
 
+## 0.14.0
+
+- **Barrow Deeps and Hyjal Summit:** Forever's new raids are listed with their bosses (from ForeverDB); their loot is not known yet.
+- **Onyxia's Lair:** the Classic loot is complete again.
+- **Loot data:** now also from ForeverDB, so this data file is under the GPL v3 (see THIRD_PARTY_LICENSES.txt).
+
 ## 0.13.2
 
 - **Loot data:** updated with the latest All The Things data, nothing removed.

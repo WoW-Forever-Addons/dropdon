@@ -3,13 +3,13 @@
 ## Notes: Dungeon and raid loot for WoW Forever: every instance with its bosses and what they drop, filtered to what you can use.
 ## Notes-deDE: Dungeon- und Schlachtzugsbeute für WoW Forever: jede Instanz mit ihren Bossen und dem, was sie droppen, gefiltert auf das, was du nutzen kannst.
 ## Author: DonCoohd
-## Version: 0.13.2
+## Version: 0.14.0
 ## Category: Inventory
 ## Category-deDE: Inventar
 ## IconTexture: Interface\AddOns\Dropdon\Media\minimap
 ## SavedVariables: DropdonDB
 ## AddonCompartmentFunc: Dropdon_OnAddonCompartmentClick
-## X-License: MIT License, Copyright (c) 2026 DonCoohd
+## X-License: Code MIT License, Copyright (c) 2026 DonCoohd (LICENSE.txt). Data/Drops.lua: All The Things (MIT) and ForeverDB.net (https://foreverdb.net), GPL v3 (Data/Drops-LICENSE-GPLv3.txt, THIRD_PARTY_LICENSES.txt). Libs/LibStub: public domain.
 ## X-Curse-Project-ID: 1782347
 
 Libs\LibStub\LibStub.lua

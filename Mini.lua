@@ -79,8 +79,9 @@ function Rebuild()
     local list = Passing(b)
     local n = #list
     local bossName = ns.SplitBossName and (ns.SplitBossName(ns.BossName(b))) or ns.BossName(b)
+    -- (03.12.2026) a boss whose loot nobody knows yet shows no count
     local row = Style.Row(panel):SetText(bossName, n == 0 and "textHint" or "textPrimary")
-      :SetValue(tostring(n), n == 0 and "textHint" or C.txGold)
+      :SetValue(ns.NoLootKnown(b) and "" or tostring(n), n == 0 and "textHint" or C.txGold)
     row:SetMark(n > 0 and C.green or nil)
     row:SetActive(i == boss)
     row:SetOnClick(function() ns.MiniSelectBoss(i) end)

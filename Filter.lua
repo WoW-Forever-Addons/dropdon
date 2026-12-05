@@ -302,7 +302,11 @@ function ns.PruneUnknownItems(force)
   local gone = 0
   for _, d in pairs(ns.DROPS or {}) do
     local n
-    for _, b in ipairs(d.bosses or {}) do b.items, n = Keep(b.items) gone = gone + n end
+    for _, b in ipairs(d.bosses or {}) do
+      local had = type(b.items) == "table" and #b.items or 0
+      b.items, n = Keep(b.items) gone = gone + n
+      if had > 0 and #b.items == 0 then b.pruned = true end
+    end
     for _, q in ipairs(d.quests or {}) do q.items, n = Keep(q.items) gone = gone + n end
     if d.common then d.common, n = Keep(d.common) gone = gone + n end
   end
@@ -310,6 +314,20 @@ function ns.PruneUnknownItems(force)
   return gone
 end
 ns.PruneUnknownItems()
+
+-- (03.12.2026, the new raids from ForeverDB: bosses known, loot not yet) true for a boss without items in the data, or
+-- an instance all of whose bosses are so; a boss the Era pruning emptied does not count (its loot is known)
+function ns.NoLootKnown(x)
+  if type(x) ~= "table" then return false end
+  if type(x.bosses) == "table" then
+    if #x.bosses == 0 then return false end
+    for _, b in ipairs(x.bosses) do
+      if not ns.NoLootKnown(b) then return false end
+    end
+    return true
+  end
+  return type(x.items) == "table" and #x.items == 0 and not x.pruned
+end
 
 -- why the item is not for you (for the tile), or nil
 function ns.NotForYou(id)

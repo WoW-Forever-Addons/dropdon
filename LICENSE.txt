@@ -1,4 +1,6 @@
-This license covers Dropdon's code. The loot data in Data/Drops.lua is built from All The Things (MIT), its notice is below.
+This license covers Dropdon's code. The loot data in Data/Drops.lua is built from All The Things (MIT, its notice is
+below) and Data from ForeverDB.net (https://foreverdb.net, with Classic loot from CMaNGOS classic-db) and is licensed
+under the GNU General Public License v3, see Data/Drops-LICENSE-GPLv3.txt and THIRD_PARTY_LICENSES.txt.
 
 MIT License
 

@@ -134,3 +134,5 @@ L["Ctrl+A selects all, Ctrl+C copies."] = "Ctrl+A로 모두 선택, Ctrl+C로 �
 L["Select all"] = "모두 선택"
 L["Close"] = "닫기"
 L["diagnostics in a window to copy"] = "복사용 창에 진단 표시"
+L["Loot not known yet."] = "전리품이 아직 알려지지 않았습니다."
+L["Bosses: data from ForeverDB.net (https://foreverdb.net)."] = "우두머리: ForeverDB.net (https://foreverdb.net)의 데이터."

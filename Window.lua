@@ -137,7 +137,7 @@ local function MarkSelected(list, key)
     if it.key ~= nil then
       local on = blizz and it.key == key or false
       if it.levelColor then it.rightColor = on and C.hero or it.levelColor end
-      if it.fit then it.right = FitText(it.fit, it.all, on) end
+      if it.fit and not it.noLoot then it.right = FitText(it.fit, it.all, on) end
     end
   end
 end
@@ -224,7 +224,9 @@ local function RefreshLoot(keep)
   W.hiddenChip:SetSelected(sel.showAll)
   W.hiddenChip:SetDisabled(hidden == 0 and not sel.showAll)
   if #items == 0 then
-    W.table:SetEmpty(total == 0 and L["No loot data for this entry."] or L["No matching loot for your filters."])
+    local b = type(sel.entry) == "number" and d.bosses[sel.entry]
+    W.table:SetEmpty(total > 0 and L["No matching loot for your filters."]
+      or (b and ns.NoLootKnown(b)) and L["Loot not known yet."] or L["No loot data for this entry."])
   end
   W.table:SetItems(items, not keep)
   if #items == 0 and hidden > 0 then
@@ -244,6 +246,9 @@ local function InstanceRow(e, here)
   local tip = { ns.InstanceName(e.id, d), {} }
   if (d.min or 0) > 0 then tip[2][#tip[2] + 1] = L["Level %d to %d"]:format(d.min, d.max) end
   if d.src == "old" then tip[2][#tip[2] + 1] = L["Data from the older source: items may differ in Forever."] end
+  -- (03.12.2026) the new raids come from ForeverDB.net (its credit where the data shows); no boss with loot yet
+  if d.src == "fdb" then tip[2][#tip[2] + 1] = L["Bosses: data from ForeverDB.net (https://foreverdb.net)."] end
+  if ns.NoLootKnown(d) then tip[2][#tip[2] + 1] = L["Loot not known yet."] end
   local n = #(d.bosses or {})
   local sub = (n == 1 and L["%d boss"] or L["%d bosses"]):format(n)
   if here then sub = Hex(C.blue) .. L["You are here"] .. "|r · " .. sub end
@@ -281,8 +286,12 @@ local function BossItems(d)
     end
     local name, title = SplitName(ns.BossName(b))
     local fit = Passing(b.items)
-    out[#out + 1] = { key = i, title = name, sub = title, h = title and 36 or 28, right = FitText(fit, #b.items),
-      fit = fit, all = #b.items, rightWidth = RightW("boss"), markColor = fit > 0 and C.green or nil, tooltip = title and { ns.BossName(b) } or nil }
+    -- (03.12.2026) a boss whose loot nobody knows yet (the new raids): no "0 / 0", the tooltip says why
+    local unknown = ns.NoLootKnown(b)
+    local tip = title and { ns.BossName(b) } or nil
+    if unknown then tip = { ns.BossName(b), { L["Loot not known yet."] } } end
+    out[#out + 1] = { key = i, title = name, sub = title, h = title and 36 or 28, right = unknown and "" or FitText(fit, #b.items),
+      fit = fit, all = #b.items, noLoot = unknown, rightWidth = RightW("boss"), markColor = fit > 0 and C.green or nil, tooltip = tip }
   end
   -- 24.10. (Daniel): a divider sets the special entries apart from the bosses
   local extra = {}

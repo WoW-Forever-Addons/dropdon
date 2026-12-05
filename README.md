@@ -26,7 +26,10 @@ Ordner `Dropdon` in den AddOns-Ordner des Clients kopieren (`...\Interface\AddOn
 
 ## Daten
 Beutedaten aus All The Things (MIT, https://github.com/ATTWoWAddon/AllTheThings), nur Gegenstände, die der Forever-Client kennt.
-Die neuen Forever-Dungeons kommen dazu, sobald ihre Beute bekannt ist.
+Die neuen Forever-Schlachtzüge (Barrow Deeps, Hyjal Summit) mit ihren Bossen und die Classic-Beute von Onyxia: Data from
+ForeverDB.net (https://foreverdb.net), GPL v3 (Onyxias Classic-Beute dort aus CMaNGOS classic-db, GPL v3). Die Beute der neuen
+Schlachtzüge kommt dazu, sobald sie bekannt ist; bis dahin steht dort "Beute noch nicht bekannt".
 
 ## Lizenz
-MIT, siehe LICENSE.txt (mit dem Hinweis von All The Things).
+Code MIT (LICENSE.txt, mit dem Hinweis von All The Things). Beutedaten (Data/Drops.lua) aus All The Things und Data from
+ForeverDB.net (https://foreverdb.net), GPL v3; siehe THIRD_PARTY_LICENSES.txt und Data/Drops-LICENSE-GPLv3.txt.

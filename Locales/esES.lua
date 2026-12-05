@@ -134,3 +134,5 @@ L["Ctrl+A selects all, Ctrl+C copies."] = "Ctrl+A selecciona todo, Ctrl+C copia.
 L["Select all"] = "Seleccionar todo"
 L["Close"] = "Cerrar"
 L["diagnostics in a window to copy"] = "diagnóstico en una ventana para copiar"
+L["Loot not known yet."] = "Botín aún no conocido."
+L["Bosses: data from ForeverDB.net (https://foreverdb.net)."] = "Jefes: datos de ForeverDB.net (https://foreverdb.net)."

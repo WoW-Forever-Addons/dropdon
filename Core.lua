@@ -293,8 +293,8 @@ function ns.DiagLines()
   end
   Add(("Client: %s build %s toc %s, locale %s%s"):format(tostring(version or "?"), tostring(build or "?"), tostring(toc or "?"),
     tostring(ns.Call(GetLocale) or "?"), (ns.IsEra and ns.Call(ns.IsEra)) and ", Classic Era" or ""))
-  -- the loot data: instances, bosses, items (bosses, quest rewards, shared drops), ATT files new / old
-  local inst, raids, bosses, items, seen, new, old = 0, 0, 0, 0, {}, 0, 0
+  -- the loot data: instances, bosses, items (bosses, quest rewards, shared drops), ATT files new / old, ForeverDB only
+  local inst, raids, bosses, items, seen, new, old, fdb = 0, 0, 0, 0, {}, 0, 0, 0
   local function Count(list)
     for _, e in ipairs(type(list) == "table" and list or {}) do
       local ids = type(e) == "table" and e.items or nil
@@ -307,12 +307,12 @@ function ns.DiagLines()
   for _, d in pairs(type(ns.DROPS) == "table" and ns.DROPS or {}) do
     inst = inst + 1
     if d.raid then raids = raids + 1 end
-    if d.src == "old" then old = old + 1 else new = new + 1 end
+    if d.src == "old" then old = old + 1 elseif d.src == "fdb" then fdb = fdb + 1 else new = new + 1 end
     bosses = bosses + #(d.bosses or {})
     Count(d.bosses) Count(d.quests) Count(d.common)
   end
-  Add(("Data: %d instances (%d dungeons, %d raids), %d bosses, %d items; ATT files new %d, old %d"):format(
-    inst, inst - raids, raids, bosses, items, new, old))
+  Add(("Data: %d instances (%d dungeons, %d raids), %d bosses, %d items; ATT files new %d, old %d; ForeverDB %d"):format(
+    inst, inst - raids, raids, bosses, items, new, old, fdb))
   local here = ns.CurrentInstance and ns.Call(ns.CurrentInstance)
   Add("Here: " .. (here and (tostring(ns.DROPS[here] and ns.DROPS[here].name or "?") .. " (" .. tostring(here) .. ")") or "no instance"))
   local db = ns.db or {}
