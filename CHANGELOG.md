@@ -1,5 +1,9 @@
 # Changes
 
+## 0.14.1
+
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 0.14.0
 
 - **Barrow Deeps and Hyjal Summit:** Forever's new raids are listed with their bosses (from ForeverDB); their loot is not known yet.
