@@ -349,6 +349,7 @@ ns.DROPS = {
       { id = 7501, name = "The Light and How To Swing It", items = { 18472 } },
       { id = 7877, name = "The Treasure of the Shen'dralar", items = { 18421, 18420, 18424 } },
       { id = 7703, name = "Unfinished Gordok Business", items = { 18367, 18368, 18366, 18369 } },
+      { id = 98685, name = "Libram of Binding", items = { 282707 } },
     },
     common = { 18357, 18360, 18363, 18356, 18362, 18401, 18358, 18364, 18361, 18359, 18459, 18464, 18451, 18462, 18458, 18463, 18450, 18460 },
   },

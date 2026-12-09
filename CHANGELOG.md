@@ -1,5 +1,9 @@
 # Changes
 
+## 0.14.2
+
+- **Data update:** loot lists from All The Things of 9 December.
+
 ## 0.14.1
 
 - **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).

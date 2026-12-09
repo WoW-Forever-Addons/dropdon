@@ -2884,6 +2884,7 @@ ns.ITEM_FALLBACK = {
   [280567] = "Small Sack of Gems|1|0|0",
   [280766] = "Satchel of Potions|2|33|0",
   [280805] = "Serrated Raptor Claw|2|33|0",
+  [282707] = "Arcanum of Binding|2|50|0",
   [282712] = "Libram of Binding|2|50|50",
   [284715] = "First Mate Band|3|22|17",
   [285292] = "Dull Sawblade|3|21|16",
