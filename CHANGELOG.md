@@ -1,5 +1,9 @@
 # Changes
 
+## 0.14.4
+
+- **Data update:** loot lists from All The Things of 15 December and our players' latest recordings.
+
 ## 0.14.3
 
 - **Loot of the Forever raids:** Barrow Deeps and Hyjal Summit now show the loot of most of their bosses (data from ForeverDB.net). Bosses whose loot is not known yet still say so. Hyjal Summit lists Bandalar once instead of twice.

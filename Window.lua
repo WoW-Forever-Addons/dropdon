@@ -247,7 +247,7 @@ local function InstanceRow(e, here)
   if (d.min or 0) > 0 then tip[2][#tip[2] + 1] = L["Level %d to %d"]:format(d.min, d.max) end
   if d.src == "old" then tip[2][#tip[2] + 1] = L["Data from the older source: items may differ in Forever."] end
   -- (03.12.2026) the new raids come from ForeverDB.net (its credit where the data shows); no boss with loot yet
-  if d.src == "fdb" then tip[2][#tip[2] + 1] = L["Bosses: data from ForeverDB.net (https://foreverdb.net)."] end
+  if d.src == "fdb" then tip[2][#tip[2] + 1] = L["Bosses and loot: data from ForeverDB.net (https://foreverdb.net)."] end
   if ns.NoLootKnown(d) then tip[2][#tip[2] + 1] = L["Loot not known yet."] end
   local n = #(d.bosses or {})
   local sub = (n == 1 and L["%d boss"] or L["%d bosses"]):format(n)
