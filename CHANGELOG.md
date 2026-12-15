@@ -1,5 +1,10 @@
 # Changes
 
+## 0.14.5
+
+- **Trash drops of the raids:** every raid has a new entry "Trash drops" under More with what its trash mobs drop (from All The Things), for example Ring of Feral Hunger and Rootsilk Cuffs in Barrow Deeps or Dream's Divide in Hyjal Summit, and the classic raids' trash loot. Item tooltips name it too.
+- **Hyjal Summit:** Anara Chillwind no longer shows as a boss without loot. She is the Priestess of the Eclipse, whose loot now stands in her place in the boss order.
+
 ## 0.14.4
 
 - **Data update:** loot lists from All The Things of 15 December and our players' latest recordings.

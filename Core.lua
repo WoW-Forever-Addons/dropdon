@@ -309,7 +309,7 @@ function ns.DiagLines()
     if d.raid then raids = raids + 1 end
     if d.src == "old" then old = old + 1 elseif d.src == "fdb" then fdb = fdb + 1 else new = new + 1 end
     bosses = bosses + #(d.bosses or {})
-    Count(d.bosses) Count(d.quests) Count(d.common)
+    Count(d.bosses) Count(d.quests) Count(d.common) Count(d.trash)
   end
   Add(("Data: %d instances (%d dungeons, %d raids), %d bosses, %d items; ATT files new %d, old %d; ForeverDB %d"):format(
     inst, inst - raids, raids, bosses, items, new, old, fdb))

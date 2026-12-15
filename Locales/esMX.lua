@@ -7,6 +7,7 @@ L["Raids"] = "Bandas"
 L["Bosses"] = "Jefes"
 L["Loot"] = "Botín"
 L["Shared drops"] = "Botín común"
+L["Trash drops"] = "Botín de esbirros" -- (15.12.2026)
 L["Quest rewards"] = "Recompensas de misión"
 L["%d items"] = "%d objetos"
 L["%d item"] = "%d objeto"

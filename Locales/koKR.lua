@@ -7,6 +7,7 @@ L["Raids"] = "공격대"
 L["Bosses"] = "우두머리"
 L["Loot"] = "전리품"
 L["Shared drops"] = "공통 전리품"
+L["Trash drops"] = "일반 몹 전리품" -- (15.12.2026)
 L["Quest rewards"] = "퀘스트 보상"
 L["%d items"] = "아이템 %d개"
 L["%d item"] = "아이템 %d개"

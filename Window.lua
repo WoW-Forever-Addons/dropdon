@@ -89,6 +89,7 @@ end
 
 local function EntryItems(d, entry)
   if entry == "common" then return d.common or {} end
+  if entry == "trash" then return d.trash or {} end
   if entry == "quests" then return (QuestItems(d)) end
   local b = d.bosses[entry]
   return b and b.items or {}
@@ -96,6 +97,7 @@ end
 
 local function EntryName(d, entry)
   if entry == "common" then return L["Shared drops"] end
+  if entry == "trash" then return L["Trash drops"] end
   if entry == "quests" then return L["Quest rewards"] end
   local b = d.bosses[entry]
   return b and (SplitName(ns.BossName(b))) or ""
@@ -299,6 +301,12 @@ local function BossItems(d)
     local fit = Passing(d.common)
     extra[#extra + 1] = { key = "common", title = L["Shared drops"], h = 28, right = FitText(fit, #d.common),
       fit = fit, all = #d.common, rightWidth = RightW("boss"), markColor = fit > 0 and C.green or nil }
+  end
+  -- (15.12.2026, Daniel: "Trash-Drops der Raids zeigen") what the raid's trash drops, from ATT's zone drops
+  if d.trash and #d.trash > 0 then
+    local fit = Passing(d.trash)
+    extra[#extra + 1] = { key = "trash", title = L["Trash drops"], h = 28, right = FitText(fit, #d.trash),
+      fit = fit, all = #d.trash, rightWidth = RightW("boss"), markColor = fit > 0 and C.green or nil }
   end
   local qi = QuestItems(d)
   if #qi > 0 then

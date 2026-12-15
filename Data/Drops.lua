@@ -3,7 +3,7 @@
 -- This file is under the GNU General Public License v3 (Drops-LICENSE-GPLv3.txt, THIRD_PARTY_LICENSES.txt).
 -- [instanceID] = { name, src ("new" = current ATT files, "old" = older ATT files, "fdb" = ForeverDB), min, max,
 --   raid, map (uiMapID), bosses = { { name, creatureID or encounterID (0 = unknown), enc, wing,
---   items = {itemIDs} } }, quests = {...}, common = {...} }
+--   items = {itemIDs} } }, quests = {...}, common = {...}, trash = {...} (raids only) }
 local _, ns = ...
 ns.DROPS = {
   [63] = { name = "Deadmines", src = "new", min = 17, max = 26, raid = false, map = 291,
@@ -150,6 +150,7 @@ ns.DROPS = {
       { id = 8195, name = "Zulian, Razzashi, and Hakkari Coins", items = { 19858 } },
     },
     common = { 22721, 22716, 22718, 19881, 22711, 22715, 19943, 22712, 19724, 19717, 19716, 19719, 19723, 19720, 19721, 19718, 19722, 22714, 22722, 22720, 22713 },
+    trash = { 12662, 20263, 19908, 20261, 20259, 20258, 19921, 19708, 19713, 19715, 19711, 19710, 19712, 19707, 19714, 19709, 19706, 19701, 19700, 19699, 19704, 19705, 19702, 19703, 19698 },
   },
   [226] = { name = "Ragefire Chasm", src = "new", min = 13, max = 20, raid = false, map = 213,
     bosses = {
@@ -662,6 +663,7 @@ ns.DROPS = {
       { id = 7486, name = "A Hero's Reward", items = { 18399, 18398 } },
     },
     common = { 18260, 18259, 18252, 21371, 18265, 18264, 18257, 18290, 18292, 18291 },
+    trash = { 20951, 17010, 17011, 16802, 16799, 16864, 16861, 16828, 16830, 16838, 16840, 16806, 16804, 16851, 16850, 16817, 16858, 16857, 16827, 16825, 16819 },
   },
   [742] = { name = "Blackwing Lair", src = "new", min = 60, max = 60, raid = true, map = 0,
     bosses = {
@@ -678,6 +680,7 @@ ns.DROPS = {
       { id = 7782, name = "The Lord of Blackrock [A] (2/2)", items = { 19366, 19383, 19384 } },
       { id = 7784, name = "The Lord of Blackrock [H] (2/2)", items = { 19383, 19366, 19384 } },
     },
+    trash = { 18562, 19434, 19437, 19436, 19362, 19354, 19358, 19435, 19439, 19438, 19183 },
   },
   [743] = { name = "Ruins of Ahn'Qiraj", src = "new", min = 60, max = 60, raid = true, map = 0,
     bosses = {
@@ -720,6 +723,7 @@ ns.DROPS = {
       { id = 8791, name = "The Fall of Ossirian", items = { 21507, 21504, 21505, 21506 } },
     },
     common = { 20888, 20884, 20885, 20889, 20890, 20886 },
+    trash = { 21801, 21804, 21803, 21805, 21800, 21802, 20873, 20869, 20866, 20870, 20868, 20871, 20867, 20872, 20864, 20861, 20863, 20862, 20859, 20865, 20860, 20858, 20768, 21761 },
   },
   [744] = { name = "Temple of Ahn'Qiraj", src = "new", min = 60, max = 60, raid = true, map = 0,
     bosses = {
@@ -805,6 +809,7 @@ ns.DROPS = {
       { id = 8802, name = "The Savior of Kalimdor", items = { 21712, 21710, 21709 } },
     },
     common = { 21232, 21237, 21229, 21693, 21694, 21697, 21696, 21692, 21695 },
+    trash = { 21218, 21323, 21321, 21324, 21837, 21856, 21838, 21890, 21888, 21889, 21836, 21891, 20876, 20879, 20875, 20878, 20881, 20877, 20874, 20882, 20864, 20861, 20863, 20862, 20859, 20865, 20860, 20858, 21230, 21762 },
   },
   [754] = { name = "Naxxramas", src = "new", min = 60, max = 60, raid = true, map = 0,
     bosses = {
@@ -919,6 +924,7 @@ ns.DROPS = {
       { id = 9232, name = "The Only Song I Know...", items = { 22700, 22699, 22702, 22701 } },
     },
     common = { 22354, 22368, 22361, 22369, 22355, 22362, 22370, 22363, 22356, 22365, 22358, 22372, 22726 },
+    trash = { 22708, 22374, 22376, 22373, 22375, 23055, 23221, 23044, 23238, 23664, 23667, 23226, 23069, 23666, 23663, 23665, 23668, 23237 },
   },
   [760] = { name = "Onyxia's Lair", src = "new", min = 60, max = 60, raid = true, map = 248,
     bosses = {
@@ -1004,14 +1010,14 @@ ns.DROPS = {
       { name = "Old Gloomlurker", id = 250070, enc = false, wing = "", items = { 278416, 278503, 278227, 278424, 278422, 278426, 278417, 278508, 278413, 278414, 278419, 278425, 278420, 278514, 278421, 278418, 278510, 278226 } },
       { name = "Gharalis the Abyssal", id = 3345, enc = true, wing = "", items = { 280206, 278435, 279492, 278428, 278545, 278441, 278504, 278228, 278432, 278436, 278433, 278439, 278431, 278430, 278438, 278434, 279491, 278442, 278440 } },
       { name = "Kathris the Haunted", id = 250077, enc = false, wing = "", items = { 279030, 279029, 279028, 278474, 278450, 278505, 278463, 278229, 278449, 278445, 278453 } },
-      { name = "Anara Chillwind", id = 249787, enc = false, wing = "", items = {  } },
+      { name = "Priestess of the Eclipse", id = 3341, enc = true, wing = "", items = { 278300, 278500, 278302, 278221, 278310, 278524, 278308, 278306, 278538, 278301, 278304, 278311, 278299, 278303, 278309, 278307, 278305, 279487 } },
       { name = "Elder Minderel", id = 3342, enc = true, wing = "", items = { 278322, 278222, 278501, 278314, 278313, 278542, 278480, 278316, 278312, 278318, 278315, 278319, 278317, 278541, 278320, 278321, 278544 } },
       { name = "Tracker Stillwind", id = 250074, enc = false, wing = "", items = { 278412, 279042, 279041, 279040, 278451, 278390, 278410, 16665, 278389, 278224 } },
       { name = "Council of Thorns", id = 3347, enc = true, wing = "", items = { 278269, 278455, 278443, 278259, 278456, 278454, 279488, 278457 } },
       { name = "Nythus the Dreambound", id = 3348, enc = true, wing = "", items = { 278395, 278405, 278394, 278429, 278464, 278475, 278461, 278473 } },
       { name = "The Wild King", id = 250079, enc = false, wing = "", items = { 280207, 279026, 279025, 279024, 280213, 278481, 279482, 278477, 291869, 278427 } },
-      { name = "Priestess of the Eclipse", id = 3341, enc = true, wing = "", items = { 278300, 278500, 278302, 278221, 278310, 278524, 278308, 278306, 278538, 278301, 278304, 278311, 278299, 278303, 278309, 278307, 278305, 279487 } },
     },
+    trash = { 279513, 279297, 279517, 279515, 279516, 279317, 279514 },
   },
   [2994] = { name = "Alcaz Prison", src = "new", min = 48, max = 53, raid = false, map = 0,
     bosses = {
@@ -1126,6 +1132,7 @@ ns.DROPS = {
       { name = "Ravus and Darlissa", id = 259905, enc = false, wing = "", items = {  } },
       { name = "Sonya Darkhallow", id = 259912, enc = false, wing = "", items = {  } },
     },
+    trash = { 279297, 279317, 18257, 279512, 279511, 18291, 275985 },
   },
   [3065] = { name = "Hall of Thanes", src = "new", min = 13, max = 20, raid = false, map = 0,
     bosses = {

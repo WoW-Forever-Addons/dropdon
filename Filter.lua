@@ -309,6 +309,7 @@ function ns.PruneUnknownItems(force)
     end
     for _, q in ipairs(d.quests or {}) do q.items, n = Keep(q.items) gone = gone + n end
     if d.common then d.common, n = Keep(d.common) gone = gone + n end
+    if d.trash then d.trash, n = Keep(d.trash) gone = gone + n end
   end
   ns.prunedItems = gone
   return gone

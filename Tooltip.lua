@@ -33,6 +33,7 @@ local function Build()
       for _, item in ipairs(b.items or {}) do Add(item, text) end
     end
     for _, item in ipairs(d.common or {}) do Add(item, ns.InstanceName(iid, d) .. " - " .. L["Shared drops"]) end
+    for _, item in ipairs(d.trash or {}) do Add(item, ns.InstanceName(iid, d) .. " - " .. L["Trash drops"]) end
   end
 end
 
