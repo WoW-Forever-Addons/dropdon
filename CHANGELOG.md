@@ -1,5 +1,10 @@
 # Changes
 
+## 0.14.6
+
+- **Data update:** loot lists from All The Things of 19 December and ForeverDB 0.91.2.
+- **Barrow Deeps:** loot for Del'lynar Songwood and for Ravus and Darlissa, who stay one boss row (Darlissa no longer shows as an extra boss). Only Sonya Darkhallow is still without known loot.
+
 ## 0.14.5
 
 - **Trash drops of the raids:** every raid has a new entry "Trash drops" under More with what its trash mobs drop (from All The Things), for example Ring of Feral Hunger and Rootsilk Cuffs in Barrow Deeps or Dream's Divide in Hyjal Summit, and the classic raids' trash loot. Item tooltips name it too.
