@@ -1,5 +1,11 @@
 # Changes
 
+## 0.14.7
+
+- **Data update:** loot lists from All The Things of 29 December and ForeverDB 0.95.0.
+- **Hyjal Summit:** many more drops for The Wild King, Council of Thorns, Nythus the Dreambound and the other bosses (King's Covenant, Thaloruun, Direclaw Greaves), and a longer list of trash drops.
+- **Barrow Deeps:** the last boss Umbrinoth has his row with loot, more trash drops. Only Sonya Darkhallow is still without known loot.
+
 ## 0.14.6
 
 - **Data update:** loot lists from All The Things of 19 December and ForeverDB 0.91.2.
