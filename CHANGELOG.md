@@ -1,5 +1,9 @@
 # Changes
 
+## 0.14.8
+
+- **Note about a newer version:** at the start of the game one line in the chat tells you when another player has a newer version of Dropdon. A switch in the options turns it off.
+
 ## 0.14.7
 
 - **Data update:** loot lists from All The Things of 29 December and ForeverDB 0.95.0.

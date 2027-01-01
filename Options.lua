@@ -29,6 +29,8 @@ local PAGES = {
       if ns.WindowReset then ns.WindowReset() end
       if ns.ApplyMiniLook then ns.ApplyMiniLook() end
     end }),
+    -- (01.01.2027) the note at the start of the game when a newer version is out (DonCore Settings 9, module Version)
+    ns.VersionOption({ addon = "Dropdon" }),
     { kind = "button", name = "Reset position", button = "Reset", tip = "Puts both windows back to their default place.",
       onClick = function() ns.ResetPanelPosition() end },
   } },
